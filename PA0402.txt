@@ -1,0 +1,23 @@
+ algorithm steps for the calculator.
+
+ step 1 - input a digit/number 
+ step 2 - select an operation (+ - * /)
+ step 3 - input second digit/number
+ step 4 - calculate
+ step 5 - you have your output.
+
+
+ sorting numbers 
+ sort the given numbers from smallest to biggest
+ 8,2,0,4,-2,6
+ step 1 - compare the biggest and the smallest number 8 and -2 and write down the smallest 
+ -2 
+ step 2- compare again your biggest and smallest numbers 8 and 0 write down the smallest 
+ 0 
+ step 3- compare your biggest and smallest numbers 8 and 2 and write down the smallest 
+ 2 
+ step 4-compare your biggest and smallest numbers 8 and 4 and write down the smallest 
+ 4
+ step 5- compare your biggest and smallest numbers 8 and 6 and write down the smallest 
+ 6
+ step 6 - now arrange the as you have written them down -2,0,2,4,6,8
