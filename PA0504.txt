@@ -1,0 +1,1 @@
+an interpreter is a type of computure program that translate and execute code line by line in real time 
